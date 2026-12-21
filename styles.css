@@ -92,6 +92,8 @@ a:focus-visible, .platform-btn:focus-visible {
   text-decoration: none; font-size: 1rem; font-weight: 600;
 }
 .button:hover { background: var(--parchment); color: var(--kingdom-ink); }
+.button.secondary { background: transparent; color: var(--flourish-cream); border: 1px solid var(--sprig-gold); margin-left: 0.5rem; }
+.button.secondary:hover { background: var(--sprig-gold); color: var(--kingdom-ink); }
 
 /* Sections */
 .section {
